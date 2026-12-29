@@ -1,0 +1,60 @@
+{
+  "name": {
+    "message": "RTL Lens"
+  },
+  "description": {
+    "message": "Preview any page right-to-left and find what breaks."
+  },
+  "direction": {
+    "message": "Direction"
+  },
+  "text": {
+    "message": "Text"
+  },
+  "original": {
+    "message": "Original"
+  },
+  "persian": {
+    "message": "Persian"
+  },
+  "long": {
+    "message": "Longer"
+  },
+  "highlight": {
+    "message": "Highlight issues"
+  },
+  "reset": {
+    "message": "Reset page"
+  },
+  "noIssues": {
+    "message": "No issues found."
+  },
+  "unavailable": {
+    "message": "This page cannot be inspected. Try a regular website."
+  },
+  "unreadable": {
+    "message": "Some stylesheets from other domains could not be read: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ruleOverflow": {
+    "message": "Page overflow"
+  },
+  "ruleClipped": {
+    "message": "Clipped text"
+  },
+  "rulePhysical": {
+    "message": "Physical CSS"
+  },
+  "elementCount": {
+    "message": "Elements: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  }
+}

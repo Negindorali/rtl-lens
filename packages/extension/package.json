@@ -1,0 +1,14 @@
+{
+  "name": "rtl-lens-extension",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "rtl-lens": "0.1.0"
+  }
+}

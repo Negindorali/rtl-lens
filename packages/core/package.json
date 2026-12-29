@@ -1,0 +1,42 @@
+{
+  "name": "rtl-lens",
+  "version": "0.1.0",
+  "description": "Find the layout bugs that appear when a page is switched to right-to-left.",
+  "keywords": [
+    "rtl",
+    "bidi",
+    "i18n",
+    "css",
+    "logical-properties",
+    "persian",
+    "arabic",
+    "hebrew"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Negindorali/rtl-lens#readme",
+  "bugs": "https://github.com/Negindorali/rtl-lens/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Negindorali/rtl-lens.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./global": "./dist/rtl-lens.global.js",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node build.js && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "prepack": "npm run build"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": {
+    "message": "RTL Lens"
+  },
+  "description": {
+    "message": "هر صفحه‌ای را راست‌به‌چپ ببینید و مشکلاتش را پیدا کنید."
+  },
+  "direction": {
+    "message": "جهت صفحه"
+  },
+  "text": {
+    "message": "متن"
+  },
+  "original": {
+    "message": "اصلی"
+  },
+  "persian": {
+    "message": "فارسی"
+  },
+  "long": {
+    "message": "بلندتر"
+  },
+  "highlight": {
+    "message": "نمایش مشکلات روی صفحه"
+  },
+  "reset": {
+    "message": "بازگرداندن صفحه"
+  },
+  "noIssues": {
+    "message": "مشکلی پیدا نشد."
+  },
+  "unavailable": {
+    "message": "این صفحه قابل بررسی نیست. یک وب‌سایت معمولی را امتحان کنید."
+  },
+  "unreadable": {
+    "message": "تعداد استایل‌شیت‌های دامنه‌های دیگر که خوانده نشدند: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ruleOverflow": {
+    "message": "بیرون‌زدگی از صفحه"
+  },
+  "ruleClipped": {
+    "message": "متن بریده‌شده"
+  },
+  "rulePhysical": {
+    "message": "CSS وابسته به چپ و راست"
+  },
+  "elementCount": {
+    "message": "تعداد المان: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  }
+}

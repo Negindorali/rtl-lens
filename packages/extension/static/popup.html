@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>RTL Lens</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <form id="controls">
+      <fieldset>
+        <legend data-i18n="direction"></legend>
+        <label><input type="radio" name="direction" value="ltr" /><span>LTR</span></label>
+        <label><input type="radio" name="direction" value="rtl" /><span>RTL</span></label>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="text"></legend>
+        <label>
+          <input type="radio" name="text" value="original" />
+          <span data-i18n="original"></span>
+        </label>
+        <label>
+          <input type="radio" name="text" value="persian" />
+          <span data-i18n="persian"></span>
+        </label>
+        <label>
+          <input type="radio" name="text" value="long" />
+          <span data-i18n="long"></span>
+        </label>
+      </fieldset>
+      <div class="actions">
+        <label class="checkbox">
+          <input type="checkbox" name="highlight" />
+          <span data-i18n="highlight"></span>
+        </label>
+        <button type="button" id="reset" data-i18n="reset"></button>
+      </div>
+    </form>
+    <p id="status" role="status" hidden></p>
+    <main id="results"></main>
+    <script src="popup.js"></script>
+  </body>
+</html>
